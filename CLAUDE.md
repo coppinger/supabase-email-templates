@@ -19,13 +19,13 @@ Visual editor for Supabase Auth email templates and custom email templates. Sing
 - **Resizable panels**: react-resizable-panels for preview/editor split
 - **Dark mode**: next-themes (dark mode only, no light toggle)
 - **Toasts**: Sonner
-- **Fonts**: DM Sans (body), DM Mono (code) via next/font/google
+- **Fonts**: DM Sans (body), Fira Code (code) via next/font/google
 
 ## Project Structure
 
 ```
 app/
-  layout.tsx          # Root layout with DM Sans/Mono fonts, TooltipProvider wrapper
+  layout.tsx          # Root layout with DM Sans/Fira Code fonts, TooltipProvider wrapper
   page.tsx            # Main page - auth gate (loading -> auth dialog -> editor), wires useAuth + useTemplateEditor
   globals.css         # Tailwind + ShadCN CSS variables (neutral base color)
   api/templates/
