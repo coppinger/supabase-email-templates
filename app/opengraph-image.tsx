@@ -2,7 +2,7 @@ import { ImageResponse } from "next/og";
 
 export const runtime = "edge";
 export const alt =
-  "Plunk Template Factory — Visual editor for Supabase Auth email templates";
+  "Supabase Template Factory — Visual editor for Supabase Auth email templates";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -110,7 +110,7 @@ export default async function OGImage() {
             marginBottom: 16,
           }}
         >
-          Plunk Template Factory
+          Supabase Template Factory
         </div>
 
         {/* Tagline */}
@@ -187,7 +187,7 @@ export default async function OGImage() {
             fontWeight: 400,
           }}
         >
-          plunktemplates.com
+          supabase-template-factory.com
         </div>
       </div>
     ),

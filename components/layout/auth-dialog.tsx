@@ -70,7 +70,7 @@ export function AuthDialog({ onSignIn, onSignUp }: AuthDialogProps) {
               <Mail className="h-4 w-4 text-primary" />
             </div>
           </div>
-          <DialogTitle className="text-center">Plunk Template Factory</DialogTitle>
+          <DialogTitle className="text-center">Supabase Template Factory</DialogTitle>
           <DialogDescription className="text-center">
             Sign in to save and sync your email templates
           </DialogDescription>

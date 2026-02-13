@@ -1,4 +1,4 @@
-# Plunk Template Factory
+# Supabase Template Factory
 
 A visual editor for Supabase Auth email templates and custom email templates. Design, preview, and export production-ready HTML emails without writing code from scratch.
 

@@ -1,4 +1,4 @@
-# Plunk Template Factory
+# Supabase Template Factory
 
 Visual editor for Supabase Auth email templates and custom email templates. Single-page Next.js app with a fixed sidebar + two-panel resizable layout: template sidebar, live preview, and code editor.
 

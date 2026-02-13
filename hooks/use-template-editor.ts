@@ -178,7 +178,7 @@ export function useTemplateEditor(authState: AuthState, projectId: string | null
     const a = document.createElement("a");
     a.href = url;
     const date = new Date().toISOString().split("T")[0];
-    a.download = `plunk-templates-${date}.json`;
+    a.download = `supabase-templates-${date}.json`;
     a.click();
     URL.revokeObjectURL(url);
   }, [getPersistedData]);
@@ -480,7 +480,7 @@ export function useTemplateEditor(authState: AuthState, projectId: string | null
         const a = document.createElement("a");
         a.href = url;
         const date = new Date().toISOString().split("T")[0];
-        a.download = `plunk-templates-${date}.zip`;
+        a.download = `supabase-templates-${date}.zip`;
         a.click();
         URL.revokeObjectURL(url);
       } finally {

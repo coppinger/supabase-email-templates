@@ -15,8 +15,8 @@ const firaCode = Fira_Code({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://plunktemplates.com"),
-  title: "Plunk Template Factory",
+  metadataBase: new URL("https://supabase-template-factory.com"),
+  title: "Supabase Template Factory",
   description:
     "Visual editor for Supabase Auth email templates. Design, preview, and export production-ready HTML emails.",
   keywords: [
@@ -26,19 +26,19 @@ export const metadata: Metadata = {
     "email editor",
     "supabase auth",
   ],
-  authors: [{ name: "Plunk Template Factory" }],
+  authors: [{ name: "Supabase Template Factory" }],
   openGraph: {
-    title: "Plunk Template Factory",
+    title: "Supabase Template Factory",
     description:
       "Visual editor for Supabase Auth email templates. Design, preview, and export production-ready HTML emails.",
-    url: "https://plunktemplates.com",
-    siteName: "Plunk Template Factory",
+    url: "https://supabase-template-factory.com",
+    siteName: "Supabase Template Factory",
     type: "website",
     locale: "en_US",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Plunk Template Factory",
+    title: "Supabase Template Factory",
     description:
       "Visual editor for Supabase Auth email templates. Design, preview, and export production-ready HTML emails.",
   },
